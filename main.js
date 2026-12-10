@@ -11,10 +11,14 @@ console.log(playername + " on asukohal x=" + playerX + " y=" + playerY);
 
 const map = [
     "###########",
+    "#..T#.....#",
     "#...#.....#",
-    "#...#.....#",
-    "#.........#",
+    "#......T..#",
     "#...#.....#",
     "#.........#",
     "###########",
 ];
+console.log("Esimene aare " + map[1][3]);
+for (let y = 0; y < map.length; y++) {
+    console.log(map[y]);
+}
