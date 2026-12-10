@@ -15,3 +15,29 @@ h1 {
 #player {
   font-size: 30px;
 }
+/* Mängulaua välimus */
+#board {
+  display: inline-grid;
+  gap: 3px;
+  padding: 10px;
+  background-color: #241f36;
+  border-radius: 12px;
+}
+
+/* Üks ruut */
+.cell {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  background-color: #2b2640;
+  border-radius: 4px;
+}
+
+/* Sein */
+.wall {
+  background-color: #5a5275;
+}
+
